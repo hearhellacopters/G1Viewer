@@ -1,90 +1,90 @@
-const $0ab2da=((b,k,c)=>{const r=atob(b),u=new Uint8Array(r.length);for(let i=0;i<r.length;i++){k=(Math.imul(k,1103515245)+12345)>>>0;u[i]=r.charCodeAt(i)^(k>>>24)}return new TextDecoder().decode(u).split(c).map(s=>Object.keys({[s]:0})[0])})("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",1435237748,"\u0000");export const VERSION = $0ab2da[0];
+const $cb1c78=((b,k,c)=>{const r=atob(b),u=new Uint8Array(r.length);for(let i=0;i<r.length;i++){k=(Math.imul(k,1103515245)+12345)>>>0;u[i]=r.charCodeAt(i)^(k>>>24)}return new TextDecoder().decode(u).split(c).map(s=>Object.keys({[s]:0})[0])})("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",2189961720,"\u0000");export const VERSION = $cb1c78[0];
 export const TexFormat = Object.freeze({
-    [$0ab2da[1]]: 0,
-    [$0ab2da[2]]: 1,
-    [$0ab2da[3]]: 2, [$0ab2da[4]]: 3, [$0ab2da[5]]: 4,
-    [$0ab2da[6]]: 5, [$0ab2da[7]]: 6, [$0ab2da[8]]: 7, [$0ab2da[9]]: 8,
-    [$0ab2da[10]]: 9, [$0ab2da[11]]: 10, [$0ab2da[12]]: 11,
-    [$0ab2da[13]]: 12, [$0ab2da[14]]: 13, [$0ab2da[15]]: 14, [$0ab2da[16]]: 15,
-    [$0ab2da[17]]: 16, [$0ab2da[18]]: 17, [$0ab2da[19]]: 18, [$0ab2da[20]]: 19,
-    [$0ab2da[21]]: 20, [$0ab2da[22]]: 21,
-    [$0ab2da[23]]: 22, [$0ab2da[24]]: 23,
-    [$0ab2da[25]]: 24, [$0ab2da[26]]: 25,
-    [$0ab2da[27]]: 26, [$0ab2da[28]]: 27, [$0ab2da[29]]: 28, [$0ab2da[30]]: 29, [$0ab2da[31]]: 30,
-    [$0ab2da[32]]: 31, [$0ab2da[33]]: 32, [$0ab2da[34]]: 33, [$0ab2da[35]]: 34, [$0ab2da[36]]: 35,
-    [$0ab2da[37]]: 36, [$0ab2da[38]]: 37, [$0ab2da[39]]: 38, [$0ab2da[40]]: 39,
-    [$0ab2da[41]]: 40, [$0ab2da[42]]: 41, [$0ab2da[43]]: 42,
-    [$0ab2da[44]]: 43, [$0ab2da[45]]: 44, [$0ab2da[46]]: 45,
-    [$0ab2da[47]]: 46, [$0ab2da[48]]: 47,
-    [$0ab2da[49]]: 48, [$0ab2da[50]]: 49, [$0ab2da[51]]: 50, [$0ab2da[52]]: 51, [$0ab2da[53]]: 52,
-    [$0ab2da[54]]: 53, [$0ab2da[55]]: 54, [$0ab2da[56]]: 55,
-    [$0ab2da[57]]: 56, [$0ab2da[58]]: 57, [$0ab2da[59]]: 58,
-    [$0ab2da[60]]: 59, [$0ab2da[61]]: 60, [$0ab2da[62]]: 61, [$0ab2da[63]]: 62, [$0ab2da[64]]: 63,
+    [$cb1c78[1]]: 0,
+    [$cb1c78[2]]: 1,
+    [$cb1c78[3]]: 2, [$cb1c78[4]]: 3, [$cb1c78[5]]: 4,
+    [$cb1c78[6]]: 5, [$cb1c78[7]]: 6, [$cb1c78[8]]: 7, [$cb1c78[9]]: 8,
+    [$cb1c78[10]]: 9, [$cb1c78[11]]: 10, [$cb1c78[12]]: 11,
+    [$cb1c78[13]]: 12, [$cb1c78[14]]: 13, [$cb1c78[15]]: 14, [$cb1c78[16]]: 15,
+    [$cb1c78[17]]: 16, [$cb1c78[18]]: 17, [$cb1c78[19]]: 18, [$cb1c78[20]]: 19,
+    [$cb1c78[21]]: 20, [$cb1c78[22]]: 21,
+    [$cb1c78[23]]: 22, [$cb1c78[24]]: 23,
+    [$cb1c78[25]]: 24, [$cb1c78[26]]: 25,
+    [$cb1c78[27]]: 26, [$cb1c78[28]]: 27, [$cb1c78[29]]: 28, [$cb1c78[30]]: 29, [$cb1c78[31]]: 30,
+    [$cb1c78[32]]: 31, [$cb1c78[33]]: 32, [$cb1c78[34]]: 33, [$cb1c78[35]]: 34, [$cb1c78[36]]: 35,
+    [$cb1c78[37]]: 36, [$cb1c78[38]]: 37, [$cb1c78[39]]: 38, [$cb1c78[40]]: 39,
+    [$cb1c78[41]]: 40, [$cb1c78[42]]: 41, [$cb1c78[43]]: 42,
+    [$cb1c78[44]]: 43, [$cb1c78[45]]: 44, [$cb1c78[46]]: 45,
+    [$cb1c78[47]]: 46, [$cb1c78[48]]: 47,
+    [$cb1c78[49]]: 48, [$cb1c78[50]]: 49, [$cb1c78[51]]: 50, [$cb1c78[52]]: 51, [$cb1c78[53]]: 52,
+    [$cb1c78[54]]: 53, [$cb1c78[55]]: 54, [$cb1c78[56]]: 55,
+    [$cb1c78[57]]: 56, [$cb1c78[58]]: 57, [$cb1c78[59]]: 58,
+    [$cb1c78[60]]: 59, [$cb1c78[61]]: 60, [$cb1c78[62]]: 61, [$cb1c78[63]]: 62, [$cb1c78[64]]: 63,
 });
 export const SwizzleMode = Object.freeze({
-    [$0ab2da[65]]: 0,
-    [$0ab2da[66]]: 1,
-    [$0ab2da[67]]: 2,
-    [$0ab2da[68]]: 3,
-    [$0ab2da[69]]: 4,
-    [$0ab2da[70]]: 5,
-    [$0ab2da[71]]: 6,
-    [$0ab2da[72]]: 7,
-    [$0ab2da[73]]: 8,
-    [$0ab2da[74]]: 9,
-    [$0ab2da[75]]: 10,
+    [$cb1c78[65]]: 0,
+    [$cb1c78[66]]: 1,
+    [$cb1c78[67]]: 2,
+    [$cb1c78[68]]: 3,
+    [$cb1c78[69]]: 4,
+    [$cb1c78[70]]: 5,
+    [$cb1c78[71]]: 6,
+    [$cb1c78[72]]: 7,
+    [$cb1c78[73]]: 8,
+    [$cb1c78[74]]: 9,
+    [$cb1c78[75]]: 10,
 });
 export const PS5TileMode = Object.freeze({
-    [$0ab2da[76]]: 0,
-    [$0ab2da[77]]: 1,
-    [$0ab2da[78]]: 5,
-    [$0ab2da[79]]: 9,
-    [$0ab2da[80]]: 0x100,
+    [$cb1c78[76]]: 0,
+    [$cb1c78[77]]: 1,
+    [$cb1c78[78]]: 5,
+    [$cb1c78[79]]: 9,
+    [$cb1c78[80]]: 0x100,
 });
 export const SwitchBlockHeightAuto = 0xFFFFFFFF;
 export const X360Endian = Object.freeze({
-    [$0ab2da[81]]: 0,
-    [$0ab2da[65]]: 0x100,
-    [$0ab2da[82]]: 0x200,
-    [$0ab2da[83]]: 0x300,
-    [$0ab2da[84]]: 0x400,
+    [$cb1c78[81]]: 0,
+    [$cb1c78[65]]: 0x100,
+    [$cb1c78[82]]: 0x200,
+    [$cb1c78[83]]: 0x300,
+    [$cb1c78[84]]: 0x400,
 });
 export const X360LoaderRows = 0x10000;
 export const PaletteFormat = Object.freeze({
-    [$0ab2da[85]]: 0, [$0ab2da[86]]: 1, [$0ab2da[87]]: 2,
+    [$cb1c78[85]]: 0, [$cb1c78[86]]: 1, [$cb1c78[87]]: 2,
 });
 export const PixelProfile = Object.freeze({
-    [$0ab2da[1]]: 0,
-    [$0ab2da[88]]: 1, [$0ab2da[89]]: 2, [$0ab2da[90]]: 3, [$0ab2da[91]]: 4,
-    [$0ab2da[92]]: 5, [$0ab2da[93]]: 6, [$0ab2da[94]]: 7, [$0ab2da[95]]: 8, [$0ab2da[96]]: 9, [$0ab2da[97]]: 10,
-    [$0ab2da[98]]: 11, [$0ab2da[99]]: 12, [$0ab2da[100]]: 13, [$0ab2da[101]]: 14, [$0ab2da[102]]: 15, [$0ab2da[103]]: 16,
-    [$0ab2da[104]]: 17, [$0ab2da[105]]: 18, [$0ab2da[106]]: 19, [$0ab2da[107]]: 20, [$0ab2da[108]]: 21, [$0ab2da[109]]: 22,
-    [$0ab2da[2]]: 23, [$0ab2da[110]]: 24, [$0ab2da[111]]: 25, [$0ab2da[112]]: 26, [$0ab2da[113]]: 27, [$0ab2da[114]]: 28,
-    [$0ab2da[86]]: 29, [$0ab2da[115]]: 30, [$0ab2da[116]]: 31, [$0ab2da[117]]: 32,
-    [$0ab2da[118]]: 33, [$0ab2da[119]]: 34,
-    [$0ab2da[120]]: 35, [$0ab2da[121]]: 36, [$0ab2da[122]]: 37, [$0ab2da[123]]: 38, [$0ab2da[124]]: 39, [$0ab2da[125]]: 40,
-    [$0ab2da[126]]: 41, [$0ab2da[127]]: 42, [$0ab2da[128]]: 43,
-    [$0ab2da[129]]: 44, [$0ab2da[130]]: 45, [$0ab2da[131]]: 46, [$0ab2da[132]]: 47, [$0ab2da[133]]: 48, [$0ab2da[134]]: 49,
-    [$0ab2da[135]]: 50, [$0ab2da[136]]: 51, [$0ab2da[137]]: 52, [$0ab2da[138]]: 53,
-    [$0ab2da[139]]: 54, [$0ab2da[140]]: 55, [$0ab2da[141]]: 56, [$0ab2da[142]]: 57, [$0ab2da[143]]: 58,
-    [$0ab2da[144]]: 59, [$0ab2da[145]]: 60, [$0ab2da[146]]: 61, [$0ab2da[147]]: 62, [$0ab2da[148]]: 63,
-    [$0ab2da[149]]: 64, [$0ab2da[150]]: 65, [$0ab2da[151]]: 66, [$0ab2da[152]]: 67, [$0ab2da[153]]: 68,
-    [$0ab2da[154]]: 69, [$0ab2da[155]]: 70, [$0ab2da[156]]: 71, [$0ab2da[157]]: 72,
+    [$cb1c78[1]]: 0,
+    [$cb1c78[88]]: 1, [$cb1c78[89]]: 2, [$cb1c78[90]]: 3, [$cb1c78[91]]: 4,
+    [$cb1c78[92]]: 5, [$cb1c78[93]]: 6, [$cb1c78[94]]: 7, [$cb1c78[95]]: 8, [$cb1c78[96]]: 9, [$cb1c78[97]]: 10,
+    [$cb1c78[98]]: 11, [$cb1c78[99]]: 12, [$cb1c78[100]]: 13, [$cb1c78[101]]: 14, [$cb1c78[102]]: 15, [$cb1c78[103]]: 16,
+    [$cb1c78[104]]: 17, [$cb1c78[105]]: 18, [$cb1c78[106]]: 19, [$cb1c78[107]]: 20, [$cb1c78[108]]: 21, [$cb1c78[109]]: 22,
+    [$cb1c78[2]]: 23, [$cb1c78[110]]: 24, [$cb1c78[111]]: 25, [$cb1c78[112]]: 26, [$cb1c78[113]]: 27, [$cb1c78[114]]: 28,
+    [$cb1c78[86]]: 29, [$cb1c78[115]]: 30, [$cb1c78[116]]: 31, [$cb1c78[117]]: 32,
+    [$cb1c78[118]]: 33, [$cb1c78[119]]: 34,
+    [$cb1c78[120]]: 35, [$cb1c78[121]]: 36, [$cb1c78[122]]: 37, [$cb1c78[123]]: 38, [$cb1c78[124]]: 39, [$cb1c78[125]]: 40,
+    [$cb1c78[126]]: 41, [$cb1c78[127]]: 42, [$cb1c78[128]]: 43,
+    [$cb1c78[129]]: 44, [$cb1c78[130]]: 45, [$cb1c78[131]]: 46, [$cb1c78[132]]: 47, [$cb1c78[133]]: 48, [$cb1c78[134]]: 49,
+    [$cb1c78[135]]: 50, [$cb1c78[136]]: 51, [$cb1c78[137]]: 52, [$cb1c78[138]]: 53,
+    [$cb1c78[139]]: 54, [$cb1c78[140]]: 55, [$cb1c78[141]]: 56, [$cb1c78[142]]: 57, [$cb1c78[143]]: 58,
+    [$cb1c78[144]]: 59, [$cb1c78[145]]: 60, [$cb1c78[146]]: 61, [$cb1c78[147]]: 62, [$cb1c78[148]]: 63,
+    [$cb1c78[149]]: 64, [$cb1c78[150]]: 65, [$cb1c78[151]]: 66, [$cb1c78[152]]: 67, [$cb1c78[153]]: 68,
+    [$cb1c78[154]]: 69, [$cb1c78[155]]: 70, [$cb1c78[156]]: 71, [$cb1c78[157]]: 72,
 });
 export const TexResult = Object.freeze({
-    [$0ab2da[158]]: 0,
-    [$0ab2da[159]]: -1,
-    [$0ab2da[160]]: -2,
-    [$0ab2da[161]]: -3,
-    [$0ab2da[162]]: -4,
-    [$0ab2da[163]]: -5,
-    [$0ab2da[164]]: -6,
-    [$0ab2da[165]]: -7,
+    [$cb1c78[158]]: 0,
+    [$cb1c78[159]]: -1,
+    [$cb1c78[160]]: -2,
+    [$cb1c78[161]]: -3,
+    [$cb1c78[162]]: -4,
+    [$cb1c78[163]]: -5,
+    [$cb1c78[164]]: -6,
+    [$cb1c78[165]]: -7,
 });
 export class TexCodecError extends Error {
     constructor(operation, code, detail) {
-        super(`${$0ab2da[166]}${operation}${$0ab2da[167]}${detail ?? $0ab2da[170]}${$0ab2da[168]}${code}${$0ab2da[169]}`);
-        this.name = $0ab2da[171];
+        super(`${$cb1c78[166]}${operation}${$cb1c78[167]}${detail ?? $cb1c78[170]}${$cb1c78[168]}${code}${$cb1c78[169]}`);
+        this.name = $cb1c78[171];
         this.code = code;
     }
 }
@@ -92,7 +92,7 @@ let defaultModulePromise = null;
 function withInput(mod, bytes, fn) {
     const ptr = mod._malloc(bytes.byteLength);
     if (!ptr)
-        throw new TexCodecError($0ab2da[172], TexResult.OUT_OF_MEMORY, $0ab2da[173]);
+        throw new TexCodecError($cb1c78[172], TexResult.OUT_OF_MEMORY, $cb1c78[173]);
     try {
         mod.HEAPU8.set(bytes, ptr);
         return fn(ptr);
@@ -109,7 +109,7 @@ function formatName(fmt) {
     for (const [k, v] of Object.entries(TexFormat))
         if (v === fmt)
             return k;
-    return `${$0ab2da[174]}${fmt}`;
+    return `${$cb1c78[174]}${fmt}`;
 }
 export class TexDecoder {
     constructor(owner) { this._owner = owner; }
@@ -118,7 +118,7 @@ export class TexDecoder {
         return withInput(mod, data, (src) => {
             const out = mod._texc_decode_alloc(format, src, data.byteLength, width, height);
             if (!out)
-                throwResult(mod, `${$0ab2da[175]}${formatName(format)}${$0ab2da[169]}`, mod._texc_last_error());
+                throwResult(mod, `${$cb1c78[175]}${formatName(format)}${$cb1c78[169]}`, mod._texc_last_error());
             const rgba = mod.HEAPU8.slice(out, out + width * height * 4);
             mod._texc_free(out);
             return rgba;
@@ -129,7 +129,7 @@ export class TexDecoder {
         return withInput(mod, data, (src) => {
             const out = mod._texc_decode_f32_alloc(format, src, data.byteLength, width, height);
             if (!out)
-                throwResult(mod, `${$0ab2da[176]}${formatName(format)}${$0ab2da[169]}`, mod._texc_last_error());
+                throwResult(mod, `${$cb1c78[176]}${formatName(format)}${$cb1c78[169]}`, mod._texc_last_error());
             const px = new Float32Array(mod.HEAPF32.buffer.slice(out, out + width * height * 16));
             mod._texc_free(out);
             return px;
@@ -140,7 +140,7 @@ export class TexDecoder {
         return withInput(mod, data, (src) => {
             const out = mod._texc_decode_swizzled_alloc(mode, format, src, data.byteLength, width, height, arg);
             if (!out)
-                throwResult(mod, `${$0ab2da[177]}${formatName(format)}${$0ab2da[169]}`, mod._texc_last_error());
+                throwResult(mod, `${$cb1c78[177]}${formatName(format)}${$cb1c78[169]}`, mod._texc_last_error());
             const rgba = mod.HEAPU8.slice(out, out + width * height * 4);
             mod._texc_free(out);
             return rgba;
@@ -154,7 +154,7 @@ export class TexDecoder {
         return withInput(mod, data, (src) => withInput(mod, palette, (pal) => {
             const out = mod._texc_decode_paletted_alloc(format, src, data.byteLength, width, height, pal, palette.byteLength, paletteFormat);
             if (!out)
-                throwResult(mod, `${$0ab2da[178]}${formatName(format)}${$0ab2da[169]}`, mod._texc_last_error());
+                throwResult(mod, `${$cb1c78[178]}${formatName(format)}${$cb1c78[169]}`, mod._texc_last_error());
             const rgba = mod.HEAPU8.slice(out, out + width * height * 4);
             mod._texc_free(out);
             return rgba;
@@ -173,14 +173,14 @@ export class TexEncoder {
         return withInput(mod, rgba, (src) => {
             const encSize = mod._texc_encoded_size(format, width, height);
             if (!encSize)
-                throwResult(mod, `${$0ab2da[179]}${formatName(format)}${$0ab2da[169]}`, TexResult.INVALID_ARG);
+                throwResult(mod, `${$cb1c78[179]}${formatName(format)}${$cb1c78[169]}`, TexResult.INVALID_ARG);
             const dst = mod._malloc(encSize);
             if (!dst)
-                throwResult(mod, $0ab2da[172], TexResult.OUT_OF_MEMORY);
+                throwResult(mod, $cb1c78[172], TexResult.OUT_OF_MEMORY);
             try {
                 const rc = mod._texc_encode_with_options(format, src, rgba.byteLength, width, height, dst, encSize, threshold);
                 if (rc !== TexResult.OK)
-                    throwResult(mod, `${$0ab2da[179]}${formatName(format)}${$0ab2da[169]}`, rc);
+                    throwResult(mod, `${$cb1c78[179]}${formatName(format)}${$cb1c78[169]}`, rc);
                 return mod.HEAPU8.slice(dst, dst + encSize);
             }
             finally {
@@ -216,7 +216,7 @@ export class TexSwizzler {
                 ? mod._texc_get_volume_layout(mode, format, width, height, depth, mipCount, arg, ptr)
                 : mod._texc_get_surface_layout(mode, format, width, height, mipCount, sliceCount, arg, ptr);
             if (rc !== 0)
-                throwResult(mod, $0ab2da[180], rc);
+                throwResult(mod, $cb1c78[180], rc);
             return readLayout(mod, ptr);
         }
         finally {
@@ -229,8 +229,8 @@ export class TexSwizzler {
         try {
             const rc = mod._texc_ps5_detect_tile_mode(format, width, height, mipCount, sliceCount, BigInt(dataSize), ptr);
             if (rc !== 0)
-                throwResult(mod, $0ab2da[181], rc);
-            return mod.getValue(ptr, $0ab2da[182]) >>> 0;
+                throwResult(mod, $cb1c78[181], rc);
+            return mod.getValue(ptr, $cb1c78[182]) >>> 0;
         }
         finally {
             mod._free(ptr);
@@ -249,8 +249,8 @@ export class TexSwizzler {
                     ? mod._texc_unswizzle_volume_mip_alloc(mode, format, src, surface.byteLength, width, height, depth, mipCount, arg, mip, sizePtr)
                     : mod._texc_unswizzle_mip_alloc(mode, format, src, surface.byteLength, width, height, mipCount, sliceCount, arg, mip, slice, sizePtr);
                 if (!out)
-                    throwResult(mod, $0ab2da[183], mod._texc_last_error());
-                const size = mod.getValue(sizePtr, $0ab2da[182]) >>> 0;
+                    throwResult(mod, $cb1c78[183], mod._texc_last_error());
+                const size = mod.getValue(sizePtr, $cb1c78[182]) >>> 0;
                 const bytes = mod.HEAPU8.slice(out, out + size);
                 mod._texc_free(out);
                 return bytes;
@@ -270,7 +270,7 @@ export class TexSwizzler {
                     ? mod._texc_reswizzle_volume_mip(mode, format, width, height, depth, mipCount, arg, mip, src, mipData.byteLength, surf, surface.byteLength)
                     : mod._texc_reswizzle_mip(mode, format, width, height, mipCount, sliceCount, arg, mip, slice, src, mipData.byteLength, surf, surface.byteLength);
                 if (rc !== 0)
-                    throwResult(mod, $0ab2da[184], rc);
+                    throwResult(mod, $cb1c78[184], rc);
                 return mod.HEAPU8.slice(surf, surf + surface.byteLength);
             }
             finally {
@@ -285,8 +285,8 @@ export class TexSwizzler {
             try {
                 const out = mod._texc_swizzle_alloc(mode, format, src, data.byteLength, width, height, arg, toLinear, sizePtr);
                 if (!out)
-                    throwResult(mod, toLinear ? $0ab2da[185] : $0ab2da[186], mod._texc_last_error());
-                const size = mod.getValue(sizePtr, $0ab2da[182]) >>> 0;
+                    throwResult(mod, toLinear ? $cb1c78[185] : $cb1c78[186], mod._texc_last_error());
+                const size = mod.getValue(sizePtr, $cb1c78[182]) >>> 0;
                 const bytes = mod.HEAPU8.slice(out, out + size);
                 mod._texc_free(out);
                 return bytes;
@@ -299,7 +299,7 @@ export class TexSwizzler {
 }
 const k_mipLayoutSize = 48;
 const k_layoutSize = 48 + 16 * k_mipLayoutSize;
-function readU32(mod, ptr) { return mod.getValue(ptr, $0ab2da[182]) >>> 0; }
+function readU32(mod, ptr) { return mod.getValue(ptr, $cb1c78[182]) >>> 0; }
 function readU64(mod, ptr) {
     return readU32(mod, ptr + 4) * 4294967296 + readU32(mod, ptr);
 }
@@ -335,17 +335,17 @@ export class TexImage {
         const sbpp = mod._texc_profile_bytes_per_pixel(srcProfile);
         const dbpp = mod._texc_profile_bytes_per_pixel(dstProfile);
         if (!sbpp || !dbpp)
-            throwResult(mod, $0ab2da[187], TexResult.INVALID_ARG);
+            throwResult(mod, $cb1c78[187], TexResult.INVALID_ARG);
         const count = pixelCount ?? Math.floor(data.byteLength / sbpp);
         return withInput(mod, data, (src) => {
             const outSize = count * dbpp;
             const dst = mod._malloc(outSize);
             if (!dst)
-                throwResult(mod, $0ab2da[172], TexResult.OUT_OF_MEMORY);
+                throwResult(mod, $cb1c78[172], TexResult.OUT_OF_MEMORY);
             try {
                 const rc = mod._texc_convert_profile(srcProfile, src, data.byteLength, dstProfile, dst, outSize, count);
                 if (rc !== TexResult.OK)
-                    throwResult(mod, $0ab2da[187], rc);
+                    throwResult(mod, $cb1c78[187], rc);
                 return mod.HEAPU8.slice(dst, dst + outSize);
             }
             finally {
@@ -354,10 +354,10 @@ export class TexImage {
         });
     }
     async flipY(data, width, height, bytesPerPixel = 4) {
-        return this._flip($0ab2da[188], data, width, height, bytesPerPixel);
+        return this._flip($cb1c78[188], data, width, height, bytesPerPixel);
     }
     async flipX(data, width, height, bytesPerPixel = 4) {
-        return this._flip($0ab2da[189], data, width, height, bytesPerPixel);
+        return this._flip($cb1c78[189], data, width, height, bytesPerPixel);
     }
     async _flip(fn, data, width, height, bytesPerPixel) {
         const mod = await this._owner._mod();
@@ -365,7 +365,7 @@ export class TexImage {
             const size = width * height * bytesPerPixel;
             const dst = mod._malloc(size);
             if (!dst)
-                throwResult(mod, $0ab2da[172], TexResult.OUT_OF_MEMORY);
+                throwResult(mod, $cb1c78[172], TexResult.OUT_OF_MEMORY);
             try {
                 const rc = mod[fn](src, data.byteLength, dst, size, width, height, bytesPerPixel);
                 if (rc !== TexResult.OK)
@@ -383,11 +383,11 @@ export class TexImage {
             const size = cropWidth * cropHeight * bytesPerPixel;
             const dst = mod._malloc(size);
             if (!dst)
-                throwResult(mod, $0ab2da[172], TexResult.OUT_OF_MEMORY);
+                throwResult(mod, $cb1c78[172], TexResult.OUT_OF_MEMORY);
             try {
                 const rc = mod._texc_crop(src, data.byteLength, width, height, bytesPerPixel, x, y, cropWidth, cropHeight, dst, size);
                 if (rc !== TexResult.OK)
-                    throwResult(mod, $0ab2da[190], rc);
+                    throwResult(mod, $cb1c78[190], rc);
                 return mod.HEAPU8.slice(dst, dst + size);
             }
             finally {
@@ -411,7 +411,7 @@ export class TexCodec {
             const factory = (await import(options.moduleUrl.toString())).default;
             return new TexCodec(await factory());
         }
-        defaultModulePromise ??= import(new URL($0ab2da[191], import.meta.url).href)
+        defaultModulePromise ??= import(new URL($cb1c78[191], import.meta.url).href)
             .then((m) => m.default());
         return new TexCodec(await defaultModulePromise);
     }
@@ -434,7 +434,7 @@ export class TexCodec {
         const { string: binary } = await this.version();
         const ok = binary === VERSION;
         if (!ok && options.throwOnMismatch)
-            throw new TexCodecError($0ab2da[192], TexResult.UNSUPPORTED, `${$0ab2da[193]}${VERSION}${$0ab2da[194]}${binary}`);
+            throw new TexCodecError($cb1c78[192], TexResult.UNSUPPORTED, `${$cb1c78[193]}${VERSION}${$cb1c78[194]}${binary}`);
         return ok;
     }
     async formatName(format) {
@@ -448,11 +448,11 @@ export class TexCodec {
         try {
             const rc = mod._texc_block_dims(format, buf, buf + 4, buf + 8);
             if (rc !== TexResult.OK)
-                throwResult(mod, $0ab2da[195], rc);
+                throwResult(mod, $cb1c78[195], rc);
             return {
-                width: mod.getValue(buf, $0ab2da[182]),
-                height: mod.getValue(buf + 4, $0ab2da[182]),
-                bytes: mod.getValue(buf + 8, $0ab2da[182]),
+                width: mod.getValue(buf, $cb1c78[182]),
+                height: mod.getValue(buf + 4, $cb1c78[182]),
+                bytes: mod.getValue(buf + 8, $cb1c78[182]),
             };
         }
         finally {
@@ -464,42 +464,42 @@ export class TexCodec {
 for (const [name, fmt] of Object.entries(TexFormat)) {
     if (fmt === TexFormat.INVALID)
         continue;
-    TexEncoder.prototype[`${$0ab2da[196]}${name}`] = function (width, height) {
+    TexEncoder.prototype[`${$cb1c78[196]}${name}`] = function (width, height) {
         return this.encodedSize(fmt, width, height);
     };
-    if (name.startsWith($0ab2da[197]))
+    if (name.startsWith($cb1c78[197]))
         continue;
-    TexDecoder.prototype[`${$0ab2da[198]}${name}`] = function (data, width, height) {
+    TexDecoder.prototype[`${$cb1c78[198]}${name}`] = function (data, width, height) {
         return this.decode(fmt, data, width, height);
     };
-    TexDecoder.prototype[`${$0ab2da[199]}${name}`] = function (data, width, height) {
+    TexDecoder.prototype[`${$cb1c78[199]}${name}`] = function (data, width, height) {
         return this.decodeF32(fmt, data, width, height);
     };
-    TexEncoder.prototype[`${$0ab2da[200]}${name}`] =
+    TexEncoder.prototype[`${$cb1c78[200]}${name}`] =
         function (rgba, width, height, options) {
             return this.encode(fmt, rgba, width, height, options);
         };
 }
 const k_modeNames = Object.freeze({
-    [$0ab2da[66]]: $0ab2da[66], [$0ab2da[67]]: $0ab2da[67], [$0ab2da[68]]: $0ab2da[201], [$0ab2da[75]]: $0ab2da[202],
-    [$0ab2da[69]]: $0ab2da[203], [$0ab2da[70]]: $0ab2da[70],
-    [$0ab2da[71]]: $0ab2da[71], [$0ab2da[72]]: $0ab2da[72], [$0ab2da[73]]: $0ab2da[204], [$0ab2da[74]]: $0ab2da[74],
+    [$cb1c78[66]]: $cb1c78[66], [$cb1c78[67]]: $cb1c78[67], [$cb1c78[68]]: $cb1c78[201], [$cb1c78[75]]: $cb1c78[202],
+    [$cb1c78[69]]: $cb1c78[203], [$cb1c78[70]]: $cb1c78[70],
+    [$cb1c78[71]]: $cb1c78[71], [$cb1c78[72]]: $cb1c78[72], [$cb1c78[73]]: $cb1c78[204], [$cb1c78[74]]: $cb1c78[74],
 });
 for (const [key, pretty] of Object.entries(k_modeNames)) {
     const mode = SwizzleMode[key];
-    TexSwizzler.prototype[`${$0ab2da[185]}${pretty}`] =
+    TexSwizzler.prototype[`${$cb1c78[185]}${pretty}`] =
         function (format, data, width, height, arg = 0) {
             return this.unswizzle(mode, format, data, width, height, arg);
         };
-    TexSwizzler.prototype[`${$0ab2da[186]}${pretty}`] =
+    TexSwizzler.prototype[`${$cb1c78[186]}${pretty}`] =
         function (format, data, width, height, arg = 0) {
             return this.reswizzle(mode, format, data, width, height, arg);
         };
-    TexSwizzler.prototype[`${$0ab2da[205]}${pretty}`] =
+    TexSwizzler.prototype[`${$cb1c78[205]}${pretty}`] =
         function (format, width, height, arg = 0) {
             return this.swizzledSize(mode, format, width, height, arg);
         };
-    TexDecoder.prototype[`${$0ab2da[206]}${pretty}`] =
+    TexDecoder.prototype[`${$cb1c78[206]}${pretty}`] =
         function (format, data, width, height, arg = 0) {
             return this.decodeSwizzled(mode, format, data, width, height, arg);
         };

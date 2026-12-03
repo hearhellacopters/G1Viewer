@@ -2,6 +2,19 @@
 
 What changed in each version of the G1 Viewer, newest first.
 
+## 1.3.0 (2026-12-03)
+
+- **Effects play closer to the games.** The effect simulation and its drawing were checked against Dissidia Final Fantasy Opera Omnia running on Android and against the engine's own code, and fixed wherever they differed. Each fix is in the engine Koei Tecmo's games share, so effects from every game change: in the viewer's test set, 24 of 30 sample effects and about 600 of 932 others play differently from 1.2.0.
+  - **Quads draw once.** Every effect quad was drawn twice, so additive glows came out twice as bright and darkening quads twice as dark. Light shafts and floor lights are now soft and faint, as in game.
+  - **Flat quads face the camera as the engine turns them.** Each one's own flags decide: some turn about their upright axis toward the eye (light shafts become full-width beams), some lie flat to the screen, and some fade as they turn edge-on.
+  - **Emitters keep as many particles as their files allow.** A particle pool grows when its file says it may, instead of stopping at its base size, and exponential fades follow the engine's timing.
+  - **Particles emitted from inside another particle move.** The speed they inherit is always full, as in the engine; it was read from the spin setting, so a parent authored with no spin left everything it emitted standing still. Opera Omnia's Garnet's falling light ball now drops instead of hanging in the air.
+  - **A group of effects with a start time waits for it** before it plays.
+  - **Effect models take their own drawing settings:** depth writes and back-face culling from their flags, and their vertex colours. They face the camera when their flags say so.
+  - **Layers flagged to dissolve wear away instead of fading,** whether models, sprites, quads or trails: as a layer's alpha falls, the parts of its texture below it are cut out while the rest stays at full strength.
+  - **Attached effects follow their attachment as their mode asks,** taking its position, turn and scale (or only some of them). Effects attached to the camera sit in front of it when **camera fades** is on.
+  - **Particles that turn to their flight path turn toward it** instead of spinning and flipping, and sprites that follow a parent no longer take the parent's turn twice.
+
 ## 1.2.0 (2026-11-10)
 
 - **Shared file names.** As an archive opens, the viewer looks for a list of names for it in the new [G1Names](https://github.com/hearhellacopters/G1Names) repository: plain CSV lists, one per game, gathered from the community's tools and the games' own data. A list whose names were checked (each hashes back to its file's id, or came from the game itself) is applied to the entries the archive leaves unnamed. An unchecked one is offered in italics and applied only when clicked. Each shows as a button under the archive's tools that switches it on or off, remembered per archive; a name you give an entry still comes first. To start: Dead or Alive 6 and Last Round, Fairy Tail, One Piece: Pirate Warriors 4, Romance of the Three Kingdoms XIV and the engine's shared files by KTID, and Bladestorm (Xbox 360) by entry; unchecked, Nioh 3, Fire Emblem: Three Houses, Attack on Titan 1 and 2, Bladestorm: Nightmare, Dynasty Warriors 4 Hyper, 6 and 6 Empires, Samurai Warriors 2 and Warriors Orochi. Send more with the save **names** button and G1Names' names form.
