@@ -2,6 +2,11 @@
 
 What changed in each version of the G1 Viewer, newest first.
 
+## 1.3.1 (2026-12-07)
+
+- **Overlapping effect layers draw in the engine's order.** Within an effect, the layers that blend, additive glows and see-through layers alike, are now drawn back to front by depth in one list, as the engine's display list draws them; of two at the same depth, the later one draws first. The viewer drew every see-through layer before every additive one, so a glow could wash out a darker layer the game draws over it. The order is the engine's, shared by all the games, so any effect whose additive and see-through layers overlap can look different from 1.3.0. Ribbons and decals keep their own passes.
+- **Opera Omnia's effect models that blend toward white do so.** Two of Dissidia Final Fantasy Opera Omnia's effect-model materials mix the layer's colour toward white by the texture, where the viewer multiplied the two. Yuffie's All Creation dome was pink and see-through; it is now white with a dark navy rim, as in the game. Only Opera Omnia's files change.
+
 ## 1.3.0 (2026-12-03)
 
 - **Effects play closer to the games.** The effect simulation and its drawing were checked against Dissidia Final Fantasy Opera Omnia running on Android and against the engine's own code, and fixed wherever they differed. Each fix is in the engine Koei Tecmo's games share, so effects from every game change: in the viewer's test set, 24 of 30 sample effects and about 600 of 932 others play differently from 1.2.0.
