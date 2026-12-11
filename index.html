@@ -202,7 +202,7 @@
     .tree .node .size { color: var(--muted); margin-left: auto; font-size: 11px; }
     .tree .node .size.area-tag { color: #6fcf97; margin-left: 6px; }
     .tree .node .size.col { flex: none; width: 64px; text-align: right; margin-left: 0; }
-    .tree .node .size.col.packed { margin-left: auto; }
+    .tree .node .size.col.type { width: 76px; text-align: left; margin-left: auto; padding-left: 6px; overflow: hidden; text-overflow: ellipsis; }
     .bone-pick { margin: 0 0 6px; }
     .bone-pick input[type=search] { width: 100%; box-sizing: border-box; margin-bottom: 3px; }
     .bone-list { max-height: 168px; overflow: auto; padding: 2px; border: 1px solid var(--border); border-radius: 4px; font-size: 12px; }
@@ -212,6 +212,9 @@
     .tree li.tree-head { position: sticky; top: 0; z-index: 1; background: var(--panel); padding: 0; border-bottom: 1px solid var(--border); }
     .tree li.tree-head .node { cursor: default; color: var(--muted); font-size: 11px; }
     .tree li.tree-head .node:hover { background: none; }
+    .tree li.tree-head .sort { cursor: pointer; user-select: none; }
+    .tree li.tree-head .sort:hover { color: var(--fg); }
+    .tree li.tree-head .sort.on { color: var(--accent); }
     .tree .node .name { overflow: hidden; text-overflow: ellipsis; }
     .tree .node.muted { color: var(--muted); cursor: default; }
     #archive-head select { max-width: 120px; font-size: 11px; text-transform: none; letter-spacing: 0; }
@@ -246,6 +249,8 @@
     .archive-search input[type=search].bad { border-color: #e06c6c; }
     .archive-search button.rx { flex: none; font: 11px ui-monospace, monospace; padding: 1px 5px; margin: 2px 0 4px; }
     .archive-search button.rx.on { border-color: var(--accent); color: var(--accent); }
+    .archive-search select.type-pick { flex: none; max-width: 120px; font-size: 11px; margin: 2px 0 4px; }
+    .archive-search select.type-pick.on { border-color: var(--accent); color: var(--accent); }
     .pager { display: flex; align-items: center; gap: 3px; font-size: 11px; padding: 0 0 4px; flex-wrap: wrap; }
     .pager-box[hidden] { display: none; }
     .pager button { font-size: 11px; padding: 0 5px; flex: none; }
@@ -369,18 +374,18 @@
     }
     @media (prefers-reduced-motion: reduce) { #left, #right { transition: none; } }
   </style>
-  <script type="module" crossorigin src="./assets/index--2528YLx.js"></script>
+  <script type="module" crossorigin src="./assets/index-CQXGeQyT.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-D1MBH40g.js">
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-hePW80VL.js">
   <link rel="modulepreload" crossorigin href="./assets/fflate-Xgao_b44.js">
   <link rel="modulepreload" crossorigin href="./assets/atrac3plus-BWvNRc0t.js">
   <link rel="modulepreload" crossorigin href="./assets/wmapro-DY-GjXHt.js">
   <link rel="modulepreload" crossorigin href="./assets/atrac3-CWFDkz-R.js">
-  <link rel="modulepreload" crossorigin href="./assets/core-DbNxJrhU.js">
-  <link rel="modulepreload" crossorigin href="./assets/engine-yB1JKPOh.js">
+  <link rel="modulepreload" crossorigin href="./assets/core-CUfCqka0.js">
+  <link rel="modulepreload" crossorigin href="./assets/engine-CNPV8Aqi.js">
   <link rel="modulepreload" crossorigin href="./assets/effectstep-DpIg-3ur.js">
   <link rel="modulepreload" crossorigin href="./assets/image-CtenkDJy.js">
-  <link rel="modulepreload" crossorigin href="./assets/renderparts-DhDx7k_k.js">
+  <link rel="modulepreload" crossorigin href="./assets/renderparts-6HFukTVf.js">
   <link rel="modulepreload" crossorigin href="./assets/wo3textures-BeonA_Tp.js">
   <link rel="modulepreload" crossorigin href="./assets/wma-CEJxn4Rb.js">
 </head>
